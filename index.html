@@ -46,24 +46,24 @@
     animation: blink 1.1s steps(1) infinite;
   }
   @keyframes blink { 50% { opacity: 0; } }
-  .langs {
-    list-style: none;
-    margin-top: 28px;
+  .motto {
+    color: var(--muted);
+    letter-spacing: 0.12em;
   }
-  .langs li { margin-bottom: 10px; }
+  .langs {
+    margin-top: 28px;
+    font-size: 1.05rem;
+    letter-spacing: 0.1em;
+  }
   .langs a {
-    display: inline-block;
     color: var(--fg);
     text-decoration: none;
-    padding: 12px 32px;
-    border: 1px solid var(--border);
-    border-radius: 6px;
-    transition: border-color .15s, background .15s;
-    font-size: 1rem;
+    transition: color .15s;
   }
-  .langs a:hover {
-    border-color: var(--accent);
-    background: rgba(122,162,247,0.06);
+  .langs a:hover { color: var(--accent); }
+  .langs .sep {
+    color: var(--muted);
+    margin: 0 10px;
   }
   footer {
     color: var(--muted);
@@ -80,10 +80,7 @@
   <div class="logo"><img src="logo.svg" alt="circle, triangle, square, cross — brush-drawn symbols"></div>
   <h1>dark7samurai&nbsp;<span class="cursor">▌</span></h1>
   <p class="motto">✯ Per Aspera Ad Astra ✯</p>
-  <ul class="langs">
-    <li><a href="ru/">// Выберите язык / Choose language — Русский</a></li>
-    <li><a href="en/">// Choose language / Выберите язык — English</a></li>
-  </ul>
+  <p class="langs"><a href="ru/">RUS</a><span class="sep">·</span><a href="en/">ENG</a></p>
   <footer>
     &gt; Taplink · Шедеврум · Telegram · VK · Steam · Пикабу · GitHub &lt;
   </footer>
