@@ -1,27 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 126" width="520" height="126">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 546 126" width="546" height="126">
   <title>PlayStation-style brush symbols: circle, triangle, square, cross</title>
   <g fill="none" stroke-linecap="round" stroke-linejoin="round">
     <!-- circle #FF481F -->
     <g stroke="#FF481F">
-      <path d="M 47,16 C 78,13 112,34 113,63 C 114,92 91,113 62,113 C 33,113 12,92 13,63 C 14,36 30,17 47,16 C 54,15 61,15 68,16" stroke-width="8.5"/>
-      <path d="M 47,16 C 78,13 112,34 113,63 C 114,92 91,113 62,113 C 33,113 12,92 13,63 C 14,36 30,17 47,16 C 54,15 61,15 68,16" stroke-width="3.5" opacity="0.5" transform="translate(4,-3)"/>
+      <path d="M 47,15 C 79,12 113,34 114,63 C 115,93 91,114 62,113 C 32,112 11,92 12,62 C 13,35 30,17 47,15 C 55,14 62,14 69,15" stroke-width="9"/>
+      <path d="M 47,15 C 79,12 113,34 114,63 C 115,93 91,114 62,113 C 32,112 11,92 12,62 C 13,35 30,17 47,15 C 55,14 62,14 69,15" stroke-width="5" opacity="0.55" transform="translate(3,-2)"/>
+      <path d="M 47,15 C 79,12 113,34 114,63 C 115,93 91,114 62,113 C 32,112 11,92 12,62 C 13,35 30,17 47,15 C 55,14 62,14 69,15" stroke-width="3" opacity="0.35" transform="translate(-3,3)"/>
     </g>
     <!-- triangle #69CC00 -->
     <g stroke="#69CC00">
-      <path d="M 194,15 C 199,28 219,66 244,104 C 246,107 245,109 242,110 C 214,108 180,108 155,110 C 151,110 149,108 151,105 C 172,68 190,32 194,15" stroke-width="8.5"/>
-      <path d="M 194,15 C 199,28 219,66 244,104 C 246,107 245,109 242,110 C 214,108 180,108 155,110 C 151,110 149,108 151,105 C 172,68 190,32 194,15" stroke-width="3.5" opacity="0.5" transform="translate(3,-2)"/>
+      <path d="M 194,14 C 200,28 220,66 246,105 C 248,108 246,110 243,110 C 214,108 179,108 153,110 C 149,110 148,108 150,104 C 171,68 190,31 194,14" stroke-width="9"/>
+      <path d="M 194,14 C 200,28 220,66 246,105 C 248,108 246,110 243,110 C 214,108 179,108 153,110 C 149,110 148,108 150,104 C 171,68 190,31 194,14" stroke-width="5" opacity="0.55" transform="translate(3,-2)"/>
+      <path d="M 194,14 C 200,28 220,66 246,105 C 248,108 246,110 243,110 C 214,108 179,108 153,110 C 149,110 148,108 150,104 C 171,68 190,31 194,14" stroke-width="3" opacity="0.35" transform="translate(-3,2)"/>
     </g>
     <!-- square #CC003A -->
     <g stroke="#CC003A">
-      <path d="M 287,19 C 314,16 351,16 374,18 C 377,44 377,85 375,106 C 349,110 311,110 287,108 C 284,82 284,44 287,19" stroke-width="8.5"/>
-      <path d="M 287,19 C 314,16 351,16 374,18 C 377,44 377,85 375,106 C 349,110 311,110 287,108 C 284,82 284,44 287,19" stroke-width="3.5" opacity="0.5" transform="translate(3,-3)"/>
+      <path d="M 288,18 C 316,15 353,15 376,17 C 380,44 379,86 377,107 C 350,111 311,111 286,109 C 283,83 283,43 288,18" stroke-width="9"/>
+      <path d="M 288,18 C 316,15 353,15 376,17 C 380,44 379,86 377,107 C 350,111 311,111 286,109 C 283,83 283,43 288,18" stroke-width="5" opacity="0.55" transform="translate(3,-3)"/>
+      <path d="M 288,18 C 316,15 353,15 376,17 C 380,44 379,86 377,107 C 350,111 311,111 286,109 C 283,83 283,43 288,18" stroke-width="3" opacity="0.35" transform="translate(-3,2)"/>
     </g>
     <!-- cross #005FCC -->
     <g stroke="#005FCC">
-      <path d="M 423,22 C 449,49 481,82 503,106" stroke-width="9"/>
-      <path d="M 503,22 C 477,50 447,79 423,106" stroke-width="9"/>
-      <path d="M 423,22 C 449,49 481,82 503,106" stroke-width="3.5" opacity="0.5" transform="translate(3,3)"/>
-      <path d="M 503,22 C 477,50 447,79 423,106" stroke-width="3.5" opacity="0.5" transform="translate(-2,3)"/>
+      <path d="M 454,21 C 480,49 512,83 534,107" stroke-width="10"/>
+      <path d="M 534,21 C 508,50 478,80 454,107" stroke-width="10"/>
+      <path d="M 454,21 C 480,49 512,83 534,107" stroke-width="5" opacity="0.55" transform="translate(3,3)"/>
+      <path d="M 534,21 C 508,50 478,80 454,107" stroke-width="5" opacity="0.55" transform="translate(-2,3)"/>
+      <path d="M 454,21 C 480,49 512,83 534,107" stroke-width="3" opacity="0.35" transform="translate(-3,-3)"/>
+      <path d="M 534,21 C 508,50 478,80 454,107" stroke-width="3" opacity="0.35" transform="translate(2,-3)"/>
     </g>
   </g>
 </svg>
